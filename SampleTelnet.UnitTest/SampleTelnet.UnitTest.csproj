@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\TelnetSample\TelnetSample.csproj" />
+    <ProjectReference Include="..\SampleTelnet\SampleTelnet.csproj" />
   </ItemGroup>
 
 </Project>

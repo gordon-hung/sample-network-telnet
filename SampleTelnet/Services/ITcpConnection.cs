@@ -1,4 +1,4 @@
-namespace TelnetSample.Services;
+namespace SampleTelnet.Services;
 
 /// <summary>
 /// A TCP connection to a remote host. Wraps <see cref="System.Net.Sockets.TcpClient"/> so the controller can be unit tested.

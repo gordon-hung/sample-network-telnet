@@ -1,6 +1,6 @@
 using System.Net.Sockets;
 
-namespace TelnetSample.Services;
+namespace SampleTelnet.Services;
 
 /// <summary>
 /// <see cref="ITcpConnection"/> implementation backed by <see cref="TcpClient"/>.

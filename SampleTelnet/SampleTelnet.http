@@ -1,0 +1,11 @@
+@SampleTelnet_HostAddress = http://localhost:5173
+
+GET {{SampleTelnet_HostAddress}}/api/info
+Accept: application/json
+
+###
+
+GET {{SampleTelnet_HostAddress}}/api/telnet/google.com?port=443
+Accept: application/json
+
+###

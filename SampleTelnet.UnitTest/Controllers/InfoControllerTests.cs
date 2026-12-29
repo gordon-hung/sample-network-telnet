@@ -4,9 +4,9 @@ using Microsoft.AspNetCore.Hosting;
 
 using NSubstitute;
 
-using TelnetSample.Controllers;
+using SampleTelnet.Controllers;
 
-namespace TelnetSample.UnitTest.Controllers;
+namespace SampleTelnet.UnitTest.Controllers;
 
 public class InfoControllerTests
 {

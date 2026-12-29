@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-network-telnet-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-network-telnet**.
 
 ## Read the README first
 
@@ -15,12 +15,12 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-network-telnet-sample`
-- Solution: `TelnetSample.sln`
+- GitHub: `gordon-hung/sample-network-telnet`
+- Solution: `SampleTelnet.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `TelnetSample.UnitTest/TelnetSample.UnitTest.csproj` (tests)
-  - `TelnetSample/TelnetSample.csproj` (web)
+  - `SampleTelnet.UnitTest/SampleTelnet.UnitTest.csproj` (tests)
+  - `SampleTelnet/SampleTelnet.csproj` (web)
 
 ## Build and test
 

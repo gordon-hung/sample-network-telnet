@@ -2,9 +2,9 @@
 using DnsClient;
 using Microsoft.AspNetCore.Mvc;
 
-using TelnetSample.Services;
+using SampleTelnet.Services;
 
-namespace TelnetSample.Controllers;
+namespace SampleTelnet.Controllers;
 [Route("api/[controller]")]
 [ApiController]
 public class TelnetController : ControllerBase

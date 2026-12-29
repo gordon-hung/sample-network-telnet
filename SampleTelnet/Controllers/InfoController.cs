@@ -3,7 +3,7 @@ using System.Net;
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc;
 
-namespace TelnetSample.Controllers;
+namespace SampleTelnet.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

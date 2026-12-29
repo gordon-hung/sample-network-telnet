@@ -10,10 +10,10 @@ using Microsoft.Extensions.Logging.Abstractions;
 using NSubstitute;
 using NSubstitute.ExceptionExtensions;
 
-using TelnetSample.Controllers;
-using TelnetSample.Services;
+using SampleTelnet.Controllers;
+using SampleTelnet.Services;
 
-namespace TelnetSample.UnitTest.Controllers;
+namespace SampleTelnet.UnitTest.Controllers;
 
 public class TelnetControllerTests
 {

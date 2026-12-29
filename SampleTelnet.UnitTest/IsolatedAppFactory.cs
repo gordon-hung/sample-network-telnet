@@ -2,9 +2,9 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.DependencyInjection;
-using TelnetSample.Controllers;
+using SampleTelnet.Controllers;
 
-namespace TelnetSample.UnitTest;
+namespace SampleTelnet.UnitTest;
 
 /// <summary>
 /// Hosts the real startup pipeline in memory. Everything that would leave the process is replaced by the caller.

@@ -5,7 +5,7 @@ using System.Net.NetworkInformation;
 using System.Net.Sockets;
 using System.Text.Json.Serialization;
 
-using TelnetSample.Services;
+using SampleTelnet.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

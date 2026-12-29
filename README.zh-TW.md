@@ -1,6 +1,6 @@
-﻿# ghlearning-network-telnet-sample
+﻿# sample-network-telnet
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-telnet-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-telnet-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-telnet-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-telnet-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-telnet-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-telnet/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-telnet/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-telnet) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-telnet/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-telnet)
 
 [English](README.md) | **繁體中文**
 
@@ -24,8 +24,8 @@ telnet google.com 443
 
 | 專案 | 職責 |
 |---|---|
-| `TelnetSample` | Web API。`TelnetController` 解析網域後連線到指定連接埠，最多等待 15 秒。`Services/ITcpConnection` 包裝 `TcpClient`（實作為 `TcpConnection`），讓 controller 可以測試。 |
-| `TelnetSample.UnitTest` | Controller 與 `TcpConnection`（連線到本機的 `TcpListener`）的單元測試。 |
+| `SampleTelnet` | Web API。`TelnetController` 解析網域後連線到指定連接埠，最多等待 15 秒。`Services/ITcpConnection` 包裝 `TcpClient`（實作為 `TcpConnection`），讓 controller 可以測試。 |
+| `SampleTelnet.UnitTest` | Controller 與 `TcpConnection`（連線到本機的 `TcpListener`）的單元測試。 |
 
 ## API
 
@@ -43,10 +43,10 @@ telnet google.com 443
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project TelnetSample
+dotnet run --project SampleTelnet
 ```
 
-開啟 `/swagger` 試用 API，或使用 `TelnetSample/TelnetSample.http`。
+開啟 `/swagger` 試用 API，或使用 `SampleTelnet/SampleTelnet.http`。
 
 ## 給 AI 代理
 

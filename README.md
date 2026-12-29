@@ -1,6 +1,6 @@
-﻿# ghlearning-network-telnet-sample
+﻿# sample-network-telnet
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-telnet-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-telnet-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-telnet-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-telnet-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-telnet-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-telnet/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-telnet/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-telnet) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-telnet/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-telnet)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -24,8 +24,8 @@ telnet google.com 443
 
 | Project | Responsibility |
 |---|---|
-| `TelnetSample` | Web API. `TelnetController` resolves the domain and connects to the port, waiting up to 15 seconds. `Services/ITcpConnection` wraps `TcpClient` (implemented by `TcpConnection`) so the controller can be tested. |
-| `TelnetSample.UnitTest` | Unit tests for the controllers and for `TcpConnection` (connects to a local `TcpListener`). |
+| `SampleTelnet` | Web API. `TelnetController` resolves the domain and connects to the port, waiting up to 15 seconds. `Services/ITcpConnection` wraps `TcpClient` (implemented by `TcpConnection`) so the controller can be tested. |
+| `SampleTelnet.UnitTest` | Unit tests for the controllers and for `TcpConnection` (connects to a local `TcpListener`). |
 
 ## API
 
@@ -43,10 +43,10 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project TelnetSample
+dotnet run --project SampleTelnet
 ```
 
-Open `/swagger` to try the API, or use `TelnetSample/TelnetSample.http`.
+Open `/swagger` to try the API, or use `SampleTelnet/SampleTelnet.http`.
 
 ## For AI agents
 

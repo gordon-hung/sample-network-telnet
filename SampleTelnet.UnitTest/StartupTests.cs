@@ -1,9 +1,9 @@
 using DnsClient;
 using Microsoft.Extensions.DependencyInjection;
 using NSubstitute;
-using TelnetSample.Services;
+using SampleTelnet.Services;
 
-namespace TelnetSample.UnitTest;
+namespace SampleTelnet.UnitTest;
 
 public class StartupTests
 {

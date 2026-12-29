@@ -1,9 +1,9 @@
 using System.Net;
 using System.Net.Sockets;
 
-using TelnetSample.Services;
+using SampleTelnet.Services;
 
-namespace TelnetSample.UnitTest.Services;
+namespace SampleTelnet.UnitTest.Services;
 
 public class TcpConnectionTests
 {
