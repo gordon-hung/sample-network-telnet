@@ -51,4 +51,4 @@ app.MapControllers();
 
 app.MapHealthChecks("/healthz");
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
